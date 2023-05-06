@@ -1,6 +1,6 @@
 | Input | Process | Output |
 |---|---|---|
-| Mode of Conversion | Prompt modes of conversion | Formula used for conversion |
+| Mode of Conversion | Prompt modes of conversion | Inputted unit|
 | Units of conversion | Get modes of conversion | Converted units |
 |  | Prompt units for conversion |  |
 |  | Get units for conversion |  |
